@@ -1,0 +1,4 @@
+@import "tailwindcss";
+@theme { --color-ink:#0b0813; --color-panel:#161224; --color-line:#2a2340; --color-accent:#8b5cf6; --font-sans: "Inter", system-ui, sans-serif; }
+body{background:radial-gradient(1200px 600px at 80% -10%,#2a1a5c55,transparent),#0b0813;color:#ece8f7;min-height:100vh}
+.fade{animation:fade .35s ease both}@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1}}
